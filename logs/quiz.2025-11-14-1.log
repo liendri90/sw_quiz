@@ -1,0 +1,381 @@
+2025-11-14 01:26:19,421 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:26:20,631 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:26:29,622 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:26:29,641 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAl
+2025-11-14 01:26:29,846 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:26:29,850 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:26:32,340 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:26:32,380 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:30:35,311 [Catalina-utility-2] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextDestroyed
+2025-11-14 01:30:49,105 [Catalina-utility-2] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextInitialized
+2025-11-14 01:30:49,570 [Catalina-utility-2] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- dataSource создался успешно
+2025-11-14 01:30:55,087 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:30:55,147 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAl
+2025-11-14 01:30:55,320 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:30:55,326 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:30:56,834 [http-nio-8080-exec-11] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:30:56,841 [http-nio-8080-exec-11] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:35:00,066 [Catalina-utility-1] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextDestroyed
+2025-11-14 01:35:17,327 [RMI TCP Connection(2)-127.0.0.1] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextInitialized
+2025-11-14 01:35:17,670 [RMI TCP Connection(2)-127.0.0.1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- dataSource создался успешно
+2025-11-14 01:35:18,138 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:35:18,160 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:35:18,657 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:35:18,658 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:35:25,281 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:35:25,338 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAl
+2025-11-14 01:35:25,601 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:35:25,603 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:35:28,018 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:35:28,027 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:38:16,040 [Catalina-utility-2] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextDestroyed
+2025-11-14 01:38:17,630 [Catalina-utility-2] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextInitialized
+2025-11-14 01:38:17,843 [Catalina-utility-2] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- dataSource создался успешно
+2025-11-14 01:38:23,421 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:38:23,442 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAl
+2025-11-14 01:38:23,511 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:38:23,519 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:38:25,888 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:38:25,892 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:38:27,518 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:38:27,525 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:38:27,546 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.QuestionRepository- Found 8 questions for quiz ID: 3
+2025-11-14 01:38:29,228 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:38:29,230 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:42:49,343 [RMI TCP Connection(2)-127.0.0.1] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextInitialized
+2025-11-14 01:42:49,632 [RMI TCP Connection(2)-127.0.0.1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- dataSource создался успешно
+2025-11-14 01:42:50,149 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:42:50,175 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:42:50,630 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:42:50,631 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:43:10,302 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:43:10,322 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAl
+2025-11-14 01:43:10,554 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:43:10,556 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:43:12,405 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:43:12,407 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:49:38,093 [Catalina-utility-2] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextDestroyed
+2025-11-14 01:49:49,517 [Catalina-utility-1] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextInitialized
+2025-11-14 01:49:49,710 [Catalina-utility-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- dataSource создался успешно
+2025-11-14 01:50:27,361 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:50:27,434 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAl
+2025-11-14 01:50:27,634 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:50:27,642 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:50:29,308 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:50:29,311 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:51:04,211 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:04,212 [http-nio-8080-exec-12] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:04,245 [http-nio-8080-exec-12] INFO  ru.itis.dis403.sw_quiz.repositories.QuizRepository- Quiz saved successfully: Насколько хорошо ты знаешь LYKN? with ID: 5
+2025-11-14 01:51:04,245 [http-nio-8080-exec-5] INFO  ru.itis.dis403.sw_quiz.repositories.QuizRepository- Quiz saved successfully: Насколько хорошо ты знаешь LYKN? with ID: 6
+2025-11-14 01:51:04,246 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:04,246 [http-nio-8080-exec-12] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:04,251 [http-nio-8080-exec-5] INFO  ru.itis.dis403.sw_quiz.repositories.QuestionRepository- Saved 1 questions successfully
+2025-11-14 01:51:04,251 [http-nio-8080-exec-12] INFO  ru.itis.dis403.sw_quiz.repositories.QuestionRepository- Saved 1 questions successfully
+2025-11-14 01:51:10,615 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:10,618 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:51:12,075 [http-nio-8080-exec-14] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:12,079 [http-nio-8080-exec-14] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:51:17,251 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:17,255 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAz_admin
+2025-11-14 01:51:17,858 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:17,860 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 01:51:20,144 [http-nio-8080-exec-16] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:20,151 [http-nio-8080-exec-16] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 4 quizzes with creators
+2025-11-14 01:51:20,153 [http-nio-8080-exec-16] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:20,155 [http-nio-8080-exec-16] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 4 quizzes with creators
+2025-11-14 01:51:29,714 [http-nio-8080-exec-12] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:29,720 [http-nio-8080-exec-12] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:29,725 [http-nio-8080-exec-12] DEBUG ru.itis.dis403.sw_quiz.repositories.QuestionRepository- Found 1 questions for quiz ID: 5
+2025-11-14 01:51:33,416 [http-nio-8080-exec-17] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:33,419 [http-nio-8080-exec-17] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 4 quizzes with creators
+2025-11-14 01:51:33,419 [http-nio-8080-exec-17] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:33,421 [http-nio-8080-exec-17] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 4 quizzes with creators
+2025-11-14 01:51:40,674 [http-nio-8080-exec-18] ERROR ru.itis.dis403.sw_quiz.controllers.AdminQuizzesServlet- 
+java.lang.IllegalArgumentException: Неверные параметры запроса
+	at ru.itis.dis403.sw_quiz.controllers.AdminQuizzesServlet.doPost(AdminQuizzesServlet.java:43) ~[classes/:?]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[servlet-api.jar:6.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[servlet-api.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130) ~[catalina.jar:11.0.11]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-websocket.jar:11.0.11]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at ru.itis.dis403.sw_quiz.filters.ContextPathFilter.doFilter(ContextPathFilter.java:20) ~[classes/:?]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at ru.itis.dis403.sw_quiz.filters.AdminFilter.doFilter(AdminFilter.java:35) ~[classes/:?]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:666) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343) ~[catalina.jar:11.0.11]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:396) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1780) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:948) ~[tomcat-util.jar:11.0.11]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:482) ~[tomcat-util.jar:11.0.11]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-util.jar:11.0.11]
+	at java.lang.Thread.run(Thread.java:1570) ~[?:?]
+2025-11-14 01:51:47,003 [http-nio-8080-exec-13] ERROR ru.itis.dis403.sw_quiz.controllers.AdminQuizzesServlet- 
+java.lang.IllegalArgumentException: Неверные параметры запроса
+	at ru.itis.dis403.sw_quiz.controllers.AdminQuizzesServlet.doPost(AdminQuizzesServlet.java:43) ~[classes/:?]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[servlet-api.jar:6.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[servlet-api.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130) ~[catalina.jar:11.0.11]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-websocket.jar:11.0.11]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at ru.itis.dis403.sw_quiz.filters.ContextPathFilter.doFilter(ContextPathFilter.java:20) ~[classes/:?]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at ru.itis.dis403.sw_quiz.filters.AdminFilter.doFilter(AdminFilter.java:35) ~[classes/:?]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:666) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343) ~[catalina.jar:11.0.11]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:396) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1780) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:948) ~[tomcat-util.jar:11.0.11]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:482) ~[tomcat-util.jar:11.0.11]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-util.jar:11.0.11]
+	at java.lang.Thread.run(Thread.java:1570) ~[?:?]
+2025-11-14 01:51:52,087 [http-nio-8080-exec-15] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:52,090 [http-nio-8080-exec-15] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:52,091 [http-nio-8080-exec-15] DEBUG ru.itis.dis403.sw_quiz.repositories.QuestionRepository- Found 1 questions for quiz ID: 6
+2025-11-14 01:51:54,203 [http-nio-8080-exec-19] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:54,206 [http-nio-8080-exec-19] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 4 quizzes with creators
+2025-11-14 01:51:54,206 [http-nio-8080-exec-19] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 01:51:54,207 [http-nio-8080-exec-19] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 4 quizzes with creators
+2025-11-14 01:51:57,422 [http-nio-8080-exec-10] ERROR ru.itis.dis403.sw_quiz.controllers.AdminQuizzesServlet- 
+java.lang.IllegalArgumentException: Неверные параметры запроса
+	at ru.itis.dis403.sw_quiz.controllers.AdminQuizzesServlet.doPost(AdminQuizzesServlet.java:43) ~[classes/:?]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[servlet-api.jar:6.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[servlet-api.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130) ~[catalina.jar:11.0.11]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-websocket.jar:11.0.11]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at ru.itis.dis403.sw_quiz.filters.ContextPathFilter.doFilter(ContextPathFilter.java:20) ~[classes/:?]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at ru.itis.dis403.sw_quiz.filters.AdminFilter.doFilter(AdminFilter.java:35) ~[classes/:?]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:666) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343) ~[catalina.jar:11.0.11]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:396) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1780) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:948) ~[tomcat-util.jar:11.0.11]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:482) ~[tomcat-util.jar:11.0.11]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-util.jar:11.0.11]
+	at java.lang.Thread.run(Thread.java:1570) ~[?:?]
+2025-11-14 01:52:01,784 [http-nio-8080-exec-16] ERROR ru.itis.dis403.sw_quiz.controllers.AdminQuizzesServlet- 
+java.lang.IllegalArgumentException: Неверные параметры запроса
+	at ru.itis.dis403.sw_quiz.controllers.AdminQuizzesServlet.doPost(AdminQuizzesServlet.java:43) ~[classes/:?]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[servlet-api.jar:6.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[servlet-api.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130) ~[catalina.jar:11.0.11]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-websocket.jar:11.0.11]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at ru.itis.dis403.sw_quiz.filters.ContextPathFilter.doFilter(ContextPathFilter.java:20) ~[classes/:?]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at ru.itis.dis403.sw_quiz.filters.AdminFilter.doFilter(AdminFilter.java:35) ~[classes/:?]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:666) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343) ~[catalina.jar:11.0.11]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:396) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1780) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:948) ~[tomcat-util.jar:11.0.11]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:482) ~[tomcat-util.jar:11.0.11]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-util.jar:11.0.11]
+	at java.lang.Thread.run(Thread.java:1570) ~[?:?]
+2025-11-14 01:52:06,578 [http-nio-8080-exec-11] ERROR ru.itis.dis403.sw_quiz.controllers.AdminQuizzesServlet- 
+java.lang.IllegalArgumentException: Неверные параметры запроса
+	at ru.itis.dis403.sw_quiz.controllers.AdminQuizzesServlet.doPost(AdminQuizzesServlet.java:43) ~[classes/:?]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[servlet-api.jar:6.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[servlet-api.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130) ~[catalina.jar:11.0.11]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-websocket.jar:11.0.11]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at ru.itis.dis403.sw_quiz.filters.ContextPathFilter.doFilter(ContextPathFilter.java:20) ~[classes/:?]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at ru.itis.dis403.sw_quiz.filters.AdminFilter.doFilter(AdminFilter.java:35) ~[classes/:?]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:666) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343) ~[catalina.jar:11.0.11]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:396) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1780) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:948) ~[tomcat-util.jar:11.0.11]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:482) ~[tomcat-util.jar:11.0.11]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-util.jar:11.0.11]
+	at java.lang.Thread.run(Thread.java:1570) ~[?:?]
+2025-11-14 01:52:17,034 [http-nio-8080-exec-17] ERROR ru.itis.dis403.sw_quiz.controllers.AdminQuizzesServlet- 
+java.lang.IllegalArgumentException: Неверные параметры запроса
+	at ru.itis.dis403.sw_quiz.controllers.AdminQuizzesServlet.doPost(AdminQuizzesServlet.java:43) ~[classes/:?]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[servlet-api.jar:6.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[servlet-api.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130) ~[catalina.jar:11.0.11]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-websocket.jar:11.0.11]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at ru.itis.dis403.sw_quiz.filters.ContextPathFilter.doFilter(ContextPathFilter.java:20) ~[classes/:?]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at ru.itis.dis403.sw_quiz.filters.AdminFilter.doFilter(AdminFilter.java:35) ~[classes/:?]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:666) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343) ~[catalina.jar:11.0.11]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:396) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1780) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:948) ~[tomcat-util.jar:11.0.11]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:482) ~[tomcat-util.jar:11.0.11]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-util.jar:11.0.11]
+	at java.lang.Thread.run(Thread.java:1570) ~[?:?]
+2025-11-14 01:53:17,434 [http-nio-8080-exec-13] ERROR ru.itis.dis403.sw_quiz.controllers.AdminQuizzesServlet- 
+java.lang.IllegalArgumentException: Неверные параметры запроса
+	at ru.itis.dis403.sw_quiz.controllers.AdminQuizzesServlet.doPost(AdminQuizzesServlet.java:43) ~[classes/:?]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[servlet-api.jar:6.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[servlet-api.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:130) ~[catalina.jar:11.0.11]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-websocket.jar:11.0.11]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at ru.itis.dis403.sw_quiz.filters.ContextPathFilter.doFilter(ContextPathFilter.java:20) ~[classes/:?]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at ru.itis.dis403.sw_quiz.filters.AdminFilter.doFilter(AdminFilter.java:35) ~[classes/:?]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:109) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:79) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:666) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[catalina.jar:11.0.11]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343) ~[catalina.jar:11.0.11]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:396) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1780) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-coyote.jar:11.0.11]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:948) ~[tomcat-util.jar:11.0.11]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:482) ~[tomcat-util.jar:11.0.11]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-util.jar:11.0.11]
+	at java.lang.Thread.run(Thread.java:1570) ~[?:?]
+2025-11-14 02:14:51,314 [Catalina-utility-2] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextDestroyed
+2025-11-14 02:17:53,018 [Catalina-utility-1] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextInitialized
+2025-11-14 02:17:53,338 [Catalina-utility-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- dataSource создался успешно
+2025-11-14 02:22:21,530 [RMI TCP Connection(2)-127.0.0.1] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextInitialized
+2025-11-14 02:22:21,860 [RMI TCP Connection(2)-127.0.0.1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- dataSource создался успешно
+2025-11-14 02:22:22,080 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:22:22,113 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 02:22:22,555 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:22:22,556 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 02:26:32,725 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:26:32,758 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAz_admin
+2025-11-14 02:26:33,347 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:26:33,349 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 02:26:35,465 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:26:35,468 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 4 quizzes with creators
+2025-11-14 02:26:35,470 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:26:35,472 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 4 quizzes with creators
+2025-11-14 02:26:41,611 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:26:41,672 [http-nio-8080-exec-8] INFO  ru.itis.dis403.sw_quiz.repositories.QuizRepository- Quiz deleted successfully, ID: 6
+2025-11-14 02:26:44,528 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:26:44,535 [http-nio-8080-exec-7] INFO  ru.itis.dis403.sw_quiz.repositories.QuizRepository- Quiz status updated for ID: 5, status: REJECTED
+2025-11-14 02:26:44,536 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:26:44,539 [http-nio-8080-exec-7] INFO  ru.itis.dis403.sw_quiz.repositories.QuizRepository- Quiz approval status updated for ID: 5, approved: false
+2025-11-14 02:26:51,647 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:26:51,649 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 02:26:54,305 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:26:54,308 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 02:27:01,732 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:27:01,735 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAl
+2025-11-14 02:27:01,895 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:27:01,897 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 02:27:04,851 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:27:04,853 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 02:27:08,299 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:27:08,308 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizResultRepository- Found 1 quiz results for user ID: 2
+2025-11-14 02:27:11,832 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:27:11,835 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 02:27:14,266 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:27:14,270 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- Found 2 top users
+2025-11-14 02:27:16,198 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:27:16,199 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 02:27:20,499 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:27:20,501 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 quizzes in category: K-pop
+2025-11-14 02:27:25,533 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:27:25,535 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- Found 2 top users
+2025-11-14 02:27:28,592 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:27:28,594 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 02:27:33,305 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:27:33,307 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 02:27:35,901 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:27:35,903 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 02:27:37,015 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 02:27:37,017 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 17:34:22,309 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 17:34:22,336 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 17:34:27,428 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 17:34:27,431 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 19:44:48,661 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 19:44:48,683 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAl
+2025-11-14 19:44:48,892 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 19:44:48,895 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 19:44:51,396 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 19:44:51,397 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 19:45:01,845 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 19:45:01,847 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 19:45:04,139 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 19:45:04,140 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 19:45:11,664 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 19:45:11,665 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAz_admin
+2025-11-14 19:45:12,256 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 19:45:12,258 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 19:45:14,953 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 19:45:14,957 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 19:45:19,017 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 19:45:19,018 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-14 19:45:20,804 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 19:45:20,812 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 3 quizzes with creators
+2025-11-14 19:45:20,812 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-14 19:45:20,813 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 3 quizzes with creators

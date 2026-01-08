@@ -1,0 +1,58 @@
+2025-11-10 22:34:56,152 [RMI TCP Connection(2)-127.0.0.1] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextInitialized
+2025-11-10 22:34:56,767 [RMI TCP Connection(2)-127.0.0.1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- dataSource создался успешно
+2025-11-10 23:06:46,791 [Catalina-utility-2] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextDestroyed
+2025-11-10 23:06:58,532 [Catalina-utility-2] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextInitialized
+2025-11-10 23:06:58,839 [Catalina-utility-2] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- dataSource создался успешно
+2025-11-10 23:07:54,616 [http-nio-8080-exec-12] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:07:54,758 [http-nio-8080-exec-12] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 0 approved quizzes
+2025-11-10 23:07:58,975 [http-nio-8080-exec-14] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:07:59,008 [http-nio-8080-exec-14] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 0 quizzes in category: SEVENTEEN
+2025-11-10 23:08:06,254 [http-nio-8080-exec-16] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:08:06,273 [http-nio-8080-exec-16] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- Found 0 top users
+2025-11-10 23:25:00,735 [Catalina-utility-2] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextDestroyed
+2025-11-10 23:25:12,401 [Catalina-utility-1] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextInitialized
+2025-11-10 23:25:12,663 [Catalina-utility-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- dataSource создался успешно
+2025-11-10 23:25:29,145 [RMI TCP Connection(2)-127.0.0.1] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextInitialized
+2025-11-10 23:25:29,536 [RMI TCP Connection(2)-127.0.0.1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- dataSource создался успешно
+2025-11-10 23:26:08,889 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:26:08,951 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 0 approved quizzes
+2025-11-10 23:46:59,282 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:46:59,318 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User exists check for SafiullinaAz_admin: true
+2025-11-10 23:47:08,313 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:47:08,320 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAz_admin
+2025-11-10 23:47:15,573 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:47:27,956 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:47:27,961 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 0 approved quizzes
+2025-11-10 23:48:37,225 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:48:37,232 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User exists check for SafiullinaAl: false
+2025-11-10 23:48:37,398 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:48:37,413 [http-nio-8080-exec-10] INFO  ru.itis.dis403.sw_quiz.repositories.UserRepository- User added successfully: SafiullinaAl
+2025-11-10 23:48:37,413 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:48:37,414 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAl
+2025-11-10 23:49:54,501 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:49:54,503 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 0 approved quizzes
+2025-11-10 23:55:49,559 [Catalina-utility-1] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextDestroyed
+2025-11-10 23:56:01,493 [Catalina-utility-1] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextInitialized
+2025-11-10 23:56:01,802 [Catalina-utility-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- dataSource создался успешно
+2025-11-10 23:56:19,476 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:56:19,527 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAz_admin
+2025-11-10 23:56:25,748 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:59:02,288 [Catalina-utility-1] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextDestroyed
+2025-11-10 23:59:22,443 [RMI TCP Connection(4)-127.0.0.1] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextInitialized
+2025-11-10 23:59:22,832 [RMI TCP Connection(4)-127.0.0.1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- dataSource создался успешно
+2025-11-10 23:59:39,638 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:59:39,674 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAz_admin
+2025-11-10 23:59:42,406 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:59:42,417 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizResultRepository- Found 0 quiz results for user ID: 1
+2025-11-10 23:59:47,727 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:59:47,737 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 0 approved quizzes
+2025-11-10 23:59:50,189 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:59:50,191 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizResultRepository- Found 0 quiz results for user ID: 1
+2025-11-10 23:59:52,212 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:59:52,215 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- Found 2 top users
+2025-11-10 23:59:54,267 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:59:54,270 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizResultRepository- Found 0 quiz results for user ID: 1
+2025-11-10 23:59:55,628 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:59:55,630 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 0 approved quizzes
+2025-11-10 23:59:58,677 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-10 23:59:58,678 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizResultRepository- Found 0 quiz results for user ID: 1

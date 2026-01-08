@@ -1,0 +1,149 @@
+2025-11-15 01:25:51,296 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 01:25:52,110 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAz_admin
+2025-11-15 01:25:52,514 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 01:25:52,524 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 01:25:54,857 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 01:25:54,871 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizResultRepository- Found 1 quiz results for user ID: 1
+2025-11-15 14:02:58,979 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:02:58,998 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAz_admin
+2025-11-15 14:02:59,897 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:02:59,902 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 14:03:03,394 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:03:03,402 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizResultRepository- Found 1 quiz results for user ID: 1
+2025-11-15 14:03:05,673 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:03:05,676 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 14:03:07,287 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:03:07,292 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 3 quizzes with creators
+2025-11-15 14:03:07,293 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:03:07,296 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 3 quizzes with creators
+2025-11-15 14:03:17,800 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:03:17,806 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 14:03:21,062 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:03:21,064 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 14:03:24,050 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:03:24,055 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 14:03:25,591 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:03:25,593 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- Found 2 top users
+2025-11-15 14:03:28,155 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:03:28,157 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 14:03:30,817 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:03:30,823 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 3 quizzes with creators
+2025-11-15 14:03:30,824 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:03:30,825 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 3 quizzes with creators
+2025-11-15 14:28:27,765 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:28:27,773 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 3 quizzes with creators
+2025-11-15 14:28:27,774 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:28:27,775 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 3 quizzes with creators
+2025-11-15 14:28:31,870 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:28:31,876 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 14:51:06,234 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:51:06,242 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 14:51:08,859 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:51:08,861 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 14:51:11,077 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:51:11,079 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 quizzes in category: K-pop
+2025-11-15 14:51:12,762 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:51:12,767 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizResultRepository- Found 1 quiz results for user ID: 1
+2025-11-15 14:51:14,375 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:51:14,377 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 quizzes in category: K-pop
+2025-11-15 14:51:20,007 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:51:20,010 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 quizzes in category: K-pop
+2025-11-15 14:51:21,475 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:51:21,478 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- Found 2 top users
+2025-11-15 14:51:23,241 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:51:23,243 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 quizzes in category: K-pop
+2025-11-15 14:51:23,823 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:51:23,824 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 14:51:25,246 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:51:25,247 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 3 quizzes with creators
+2025-11-15 14:51:25,249 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:51:25,250 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 3 quizzes with creators
+2025-11-15 14:53:00,187 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:53:00,190 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:53:00,209 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.QuestionRepository- Found 8 questions for quiz ID: 3
+2025-11-15 14:53:16,246 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:53:16,258 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:53:16,260 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.QuestionRepository- Found 8 questions for quiz ID: 3
+2025-11-15 14:53:29,211 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:53:29,214 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 14:53:31,799 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:53:31,803 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 14:53:33,342 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:53:33,344 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 3 quizzes with creators
+2025-11-15 14:53:33,344 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 14:53:33,346 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 3 quizzes with creators
+2025-11-15 15:10:29,977 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 15:10:29,981 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 15:10:31,031 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 15:10:31,033 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 15:10:32,366 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 15:10:32,373 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 15:10:32,375 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.QuestionRepository- Found 8 questions for quiz ID: 3
+2025-11-15 15:11:37,720 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 15:11:37,723 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 15:12:05,010 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 15:12:05,012 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 15:12:05,016 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.QuestionRepository- Found 8 questions for quiz ID: 3
+2025-11-15 15:12:07,655 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 15:12:07,659 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 15:12:36,801 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 15:12:36,803 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 15:12:36,804 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.QuestionRepository- Found 8 questions for quiz ID: 3
+2025-11-15 15:12:40,754 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 15:12:40,755 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:02:34,214 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:02:34,226 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:02:35,911 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:02:35,913 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:02:38,088 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:02:38,091 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:12:01,574 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:12:01,579 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAz_admin
+2025-11-15 16:12:02,244 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:12:02,247 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:12:05,455 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:12:05,457 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:12:28,630 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:12:28,631 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:23:50,874 [RMI TCP Connection(2)-127.0.0.1] DEBUG ru.itis.dis403.sw_quiz.listener.DbContextListener- contextInitialized
+2025-11-15 16:23:51,319 [RMI TCP Connection(2)-127.0.0.1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- dataSource создался успешно
+2025-11-15 16:23:51,956 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:23:51,986 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:23:52,645 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:23:52,647 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:23:56,505 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:23:56,506 [http-nio-8080-exec-6] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:24:01,777 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:24:01,780 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:26:05,727 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:26:05,734 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:28:39,264 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:28:39,281 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- User found by username: SafiullinaAz_admin
+2025-11-15 16:28:39,910 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:28:39,912 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:28:43,146 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:28:43,168 [http-nio-8080-exec-2] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizResultRepository- Found 1 quiz results for user ID: 1
+2025-11-15 16:28:55,933 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:28:55,934 [http-nio-8080-exec-4] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:28:57,648 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:28:57,652 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 3 quizzes with creators
+2025-11-15 16:28:57,653 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:28:57,655 [http-nio-8080-exec-5] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 3 quizzes with creators
+2025-11-15 16:29:22,420 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:29:22,423 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:29:22,429 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.QuestionRepository- Found 8 questions for quiz ID: 3
+2025-11-15 16:29:28,099 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:29:28,101 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:29:28,107 [http-nio-8080-exec-9] DEBUG ru.itis.dis403.sw_quiz.repositories.QuestionRepository- Found 8 questions for quiz ID: 3
+2025-11-15 16:29:33,732 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:29:33,734 [http-nio-8080-exec-10] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:29:36,336 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:29:36,338 [http-nio-8080-exec-1] DEBUG ru.itis.dis403.sw_quiz.repositories.UserRepository- Found 2 top users
+2025-11-15 16:29:44,232 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:29:44,234 [http-nio-8080-exec-3] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:34:50,647 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:34:50,648 [http-nio-8080-exec-7] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 1 approved quizzes
+2025-11-15 16:34:51,892 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:34:51,894 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 3 quizzes with creators
+2025-11-15 16:34:51,894 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.DbConnection- отдаем подключение
+2025-11-15 16:34:51,896 [http-nio-8080-exec-8] DEBUG ru.itis.dis403.sw_quiz.repositories.QuizRepository- Found 3 quizzes with creators
